@@ -96,7 +96,8 @@ BARCODES_TOKEN=... go test ./...       # with 4 calls to the API
 
 - [Python and Node.js examples for eBay sold prices](https://github.com/disable-0001/ebay-sold-prices-api)
 - [cURL, Python and Node.js examples for resale prices](https://github.com/disable-0001/sneaker-price-api)
-- [TypeScript SDK](https://www.npmjs.com/package/@barcodesgg/sdk)
+- [TypeScript SDK](https://github.com/Murked/barcodes-js-sdk): `npm install github:Murked/barcodes-js-sdk`
+- [PHP client](https://github.com/disable-0001/barcodes-gg-php)
 - [MCP server for Claude, ChatGPT and Cursor](https://github.com/disable-0001/barcodes-gg-mcp)
 
 MIT license. The marketplace names belong to their owners. Barcodes.gg is not connected to them.
